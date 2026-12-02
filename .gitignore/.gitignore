@@ -1,0 +1,23 @@
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment files (protect passwords)
+.env
+.env.*
+!.env.example
+frontend/.env
+backend/.env
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
